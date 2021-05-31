@@ -6,7 +6,7 @@ Thus, short keep-alive-messages are sent from Host to Device. Please see the fol
 
 ## Example ##
 
-[![Screenshot 2021-05-26 at 14.52.00.png](https://bitbucket.org/repo/LXz7y4E/images/4106360713-Screenshot%202021-05-26%20at%2014.52.00.png)](https://docs.google.com/spreadsheets/d/1XaTdW5reSdnvdqAF5j6Vca5I17nXZgH5f1bPJHBmHDo/edit?usp=sharing)
+[![](images/keep_alive_messages/0.png)](https://docs.google.com/spreadsheets/d/1XaTdW5reSdnvdqAF5j6Vca5I17nXZgH5f1bPJHBmHDo/edit?usp=sharing)
 
 How to read the sheet:
 
