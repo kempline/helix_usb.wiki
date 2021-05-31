@@ -2,7 +2,7 @@
 
 As explained [here](https://bitbucket.org/heikozebresel/helix_usb/wiki/Modes), it is possible to retrieve the current preset data from the Device. An example of a complete screenshot (without any acknowledgement replies from the Host) may look like this:
 
-[![0_preset_data_table.png](https://bitbucket.org/repo/LXz7y4E/images/1738510654-0_preset_data_table.png)](Link URL)
+![](https://drive.google.com/file/d/1je63qVr3dCeP914EZ6YJtOYQT7SmpjOz/view?usp=sharing)
 
 ## Removing unnecessary communication information
 
