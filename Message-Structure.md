@@ -7,7 +7,7 @@ Example Message sent from Host (PC) to HX Stomp (click to enlarge):
 Often, the first byte seems to carry length information. 0x1b = 27. As you can see, there are actually 36 bytes in the message. I saw a consistent offset of 9 bytes all over the communication (36 - 9 = 27). Thus, I guess 
 the first 9 bytes are not part of this number. 
 
-*Don't take this as a common rule. I also saw other message where the first byte does obviously not carry the length information.*
+*Don't take this as a common rule. I also saw other message where the first byte does obviously not carry length information.*
 
 # Channels (byte 5 or 7) #
 Don't know if channel is the correct wording for this, but I found that there are three different communication paths, namely 0x1, 0x2 and 0x80. In USB there is something similar called "endpoint" but here, all three channels use the same USB-endpoint. When messages are sent to the device (HX Stomp) the 5th byte defines the channel. A reply from the device defines the channel in byte no 7. 
