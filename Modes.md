@@ -6,21 +6,21 @@ Over the years, I worked on different projects where the software is typically i
 This mode tries to pair with the HX Stomp. I don't understand what's going on in detail but one time I tried, to change the order of the calls in this mode and the Device refused talking to me. So, I assume the order of the calls is important. I also played with delays between sending the messages but that didn't seem to have much effect.
 
 (click to switch to full sheet)
-[![Screenshot 2021-05-26 at 18.58.00.png](https://bitbucket.org/repo/LXz7y4E/images/3182465962-Screenshot%202021-05-26%20at%2018.58.00.png)](https://docs.google.com/spreadsheets/d/1e7ZrbxbNIihhuzae8NWTQXSqVGUMg33lCFbfsmQY4cY/edit?usp=sharing)
+[![](images/modes/0.png)](https://docs.google.com/spreadsheets/d/1e7ZrbxbNIihhuzae8NWTQXSqVGUMg33lCFbfsmQY4cY/edit?usp=sharing)
 
 
 ## reconfigure_x1 ##
 
 Just a ruff guess: This is a reset of channel 0x1. If this is not done right after the connect/handshaking mode the Device will not talk to us.
 
-[![Screenshot 2021-05-26 at 19.08.39.png](https://bitbucket.org/repo/LXz7y4E/images/2989163623-Screenshot%202021-05-26%20at%2019.08.39.png)](https://docs.google.com/spreadsheets/d/1OGpKk00z5MQQuNB-n-r2r55Zo-chHSveI63DL3UAhLI/edit?usp=sharing)
+[![](images/modes/1.png)](https://docs.google.com/spreadsheets/d/1OGpKk00z5MQQuNB-n-r2r55Zo-chHSveI63DL3UAhLI/edit?usp=sharing)
 
 ## request_preset_name ##
 
 After reconfiguration of channel 0x1, HX Edit requests the current preset's name. This is how the request and the answer look like. In this example, the preset name is "Acoustic" coded in the bytes: 0x41, 0x63, 0x6f, 0x75, 0x73, 0x74, 0x69, 0x63. 
 
 (click to switch to Google sheet)
-[![Link Text](https://bitbucket.org/repo/LXz7y4E/images/1092895765-Screenshot%202021-05-26%20at%2019.57.16.png)](https://docs.google.com/spreadsheets/d/1mV8vMT5JL2fJTM6ZuBY0QnyKOOMPaHAbX0J7ueF2yuc/edit?usp=sharing)
+[![](images/modes/2.png)](https://docs.google.com/spreadsheets/d/1mV8vMT5JL2fJTM6ZuBY0QnyKOOMPaHAbX0J7ueF2yuc/edit?usp=sharing)
 
 ## request_preset ##
 
