@@ -2,7 +2,7 @@
 
 helix_usb is a set of python scripts allowing for communications with Line6's HX Stomp (and maybe all other Helix products like the Helix (LT), maybe Pod Go, HX Effects and the rack version) over USB. For this, I kind of reverse engineered the protocol being send between HX Control and the HX Stomp. Saying that I have completely reverse engineered the protocol is a little bit too much. Often, the scripts just react like HX Control (e.g. they answer with the same byte-sequence) but I didn't understand which information is really exchanged. Luckily, it seems to work in most of the cases.
 
-**NOTE: At the time of this writing, spontaneous communication termination is observed frequently, especially after changing the preset on the HX Stomp.**
+**NOTE: At the time of this writing, spontaneous communication termination is observed, especially after changing the preset on the HX Stomp frequently.**
 
 Used HX Stomp firmware: 3.11
 
