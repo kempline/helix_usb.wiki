@@ -2,6 +2,7 @@
 
 Example Message sent from Host (PC) to HX Stomp (click to enlarge):
 
+![](mages/message_structure/1.png)
 [![Screenshot 2021-05-26 at 15.56.51.png](https://bitbucket.org/repo/LXz7y4E/images/2050764064-Screenshot%202021-05-26%20at%2015.56.51.png)](https://docs.google.com/spreadsheets/d/1t-e-9WkWyBmIxE2yVUaxPxGDUwx6eI_myaP3cy7rbvg/edit?usp=sharing)
 
 Often, the first byte seems to carry length information. 0x1b = 27. As you can see, there are actually 36 bytes in the message. I saw a consistent offset of 9 bytes all over the communication (36 - 9 = 27). Thus, I guess 
