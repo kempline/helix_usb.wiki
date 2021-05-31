@@ -32,11 +32,11 @@ python formatter.py "0x0, 0x0, 0xf6, 0x0, 0x1, 0xd, 0x0, 0x0, 0x83"
 
 Running the script with the preset data printed above the output is (click to enlarge):
 
-[![2_preset_data_hex_fiend.png](https://bitbucket.org/repo/LXz7y4E/images/3789685234-2_preset_data_hex_fiend.png)](https://drive.google.com/file/d/15ujyVUdpG833NHxwy-OZQ9SEkAkHOBlk/view?usp=sharing)
+[![](images/reading_preset_data/2.png)](https://drive.google.com/file/d/15ujyVUdpG833NHxwy-OZQ9SEkAkHOBlk/view?usp=sharing)
 
 This can be pasted into Hex Fiend - here's how it looks like:
 
-![Screenshot 2021-05-27 at 09.25.43.png](https://bitbucket.org/repo/LXz7y4E/images/575122534-Screenshot%202021-05-27%20at%2009.25.43.png)
+![](images/reading_preset_data/3.png)
 
 ## On a first glance
 
