@@ -10,7 +10,8 @@ Once we received all the data information the first 16 bytes (bold in the screen
 
 After concatenating all the data information we receive a data chunk like this:
 (Click to enlarge)
-[![1_preset_data.png](https://bitbucket.org/repo/LXz7y4E/images/2761511781-1_preset_data.png)](https://drive.google.com/file/d/1bkibbSmXwKqzJopFn3N9S6kwJfuvC5JE/view?usp=sharing)
+
+[![](images/reading_preset_data/1.png)](https://drive.google.com/file/d/1bkibbSmXwKqzJopFn3N9S6kwJfuvC5JE/view?usp=sharing)
 
 ## Converting the data representation for Hex editors
 
