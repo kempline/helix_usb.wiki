@@ -1,6 +1,6 @@
 ## Capturing Data ##
 
-[Wireshark](https://www.wireshark.org/) is a nice tool to sniff/capture data exchanged over computer networks. It can also be used to monitor data transfers between USB devices. Even though Wireshark is available for all common operating systems, it was difficult to get USB port sniffing running on macOS. Thus, a Windows machine was used for this task.
+[Wireshark](https://www.wireshark.org/) is a nice tool to capture data exchanged over computer networks. It can also be used to monitor data transfers between USB devices. Even though Wireshark is available for all common operating systems, it was difficult to get USB port sniffing running on macOS. Thus, a Windows machine was used for this task.
 
 **Apologies for the Windows screenshots: The operating system was configured with German language - but you should get the main idea.**
 
