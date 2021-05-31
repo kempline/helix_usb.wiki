@@ -22,7 +22,7 @@ How to read the sheet:
 - Column F shows data send from Device to Host
 
 Let's take a look on line 4 (packet number 14243):
-Since it is yellow it is a keep-alive message for channel 0x80 sent from Host to Device (column E). Since the Device seems to be busy responding to messages on other channels it cannot immediately respond to this message. The reply is sent in line 9 (packet number 14529). In the meantime, Host is sending further keep-alive messages on other channels:
+Since it is yellow, it is a keep-alive message for channel 0x80 sent from Host to Device (column E). Since the Device seems to be busy responding to messages on other channels it cannot immediately respond to this message. The reply is sent in line 9 (packet number 14529). In the meantime, Host is sending further keep-alive messages on other channels:
 * line 5 for channel 0x2
 * line 8 for channel 0x1
 
