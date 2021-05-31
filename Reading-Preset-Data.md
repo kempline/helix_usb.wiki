@@ -132,7 +132,7 @@ All values for this module are transferred using the IEEE754 format, which is ex
 
 ### Floating Point values (IEEE754)
 
-For example, a simple float value (E.g. for Amp-Gain) is represented by [IEEE754 floating point representation](https://en.wikipedia.org/wiki/IEEE_754) . The separator for those values is **ca**. Example for the Brit2204 preset:
+For example, a simple float value (e.g. for Amp-Gain) is represented by [IEEE754 floating point representation](https://en.wikipedia.org/wiki/IEEE_754) . The separator for those values is **ca**. Example for the Brit2204 preset:
 
 * ca3f07ae14
 * ca3d8f5c30
