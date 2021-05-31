@@ -81,7 +81,7 @@ If you want to capture your own data being transferred between HX Stomp and HX E
 
 ## License
 
-As it can be seen in the LICENSE.txt file, this work is published under Creative Commons BY 3.0 (CC BY) license. In my understanding it says: Do what you want with the code (you can even build commercial products out of it) but make sure to credit the author of this work. At least this was my intention when I made this a public project. 
+As it can be seen in the LICENSE file, this work is published under MIT License. In my understanding it says: Do what you want with the code (you can even build commercial products out of it) but make sure to credit the author of this work. At least this was my intention when I made this a public project. 
 
 ## Liability
 
