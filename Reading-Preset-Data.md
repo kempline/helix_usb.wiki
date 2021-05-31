@@ -71,7 +71,7 @@ Given that there is snapshot data, it can be assumed that the remaining data con
 
 It seems there is a separator "0x82, 0x13", but it occurs many more times than expected. Here's the debugger's output after splitting the preset data at "0x82, 0x13".
 
-![splittined_slots.png](https://bitbucket.org/repo/LXz7y4E/images/878394263-splittined_slots.png)
+![](images/reading_preset_data/4.png)
 
 After some comparison with the values shown on the HX Stomp, it became clear, that the slot number 3 is the input slot of the *upper* sound pipeline. The following 8 entries represent the slots that can be assigned on the HX Stomp or HX Edit. The next slot (number 10) is the Output of the *upper* sound pipeline, slot 11 the Input of the *lower* sound pipeline. Following, again 8 slots that can be assigned by the user before the 20th slot represents the Output section of the *lower* sound pipeline.
 
@@ -79,7 +79,7 @@ After some comparison with the values shown on the HX Stomp, it became clear, th
 
 After removing the "unused" slots the debugger shows:
 
-![slots0-19.png](https://bitbucket.org/repo/LXz7y4E/images/2321588569-slots0-19.png)
+![](images/reading_preset_data/5.png)
 
 ## Empty slots
 
@@ -109,8 +109,8 @@ Thus, the ID of the *Brit2204* Amp is '**0a**'
 
 For the remaining modules it is necessary to find the IDs as follows:
 
-* Amp+Cab: Bettwen index 16 and '09120ac3'
-* Dual-Cab:  Bettwen index 16 and '09100ac'
+* Amp+Cab: Between index 16 and '09120ac3'
+* Dual-Cab:  Between index 16 and '09100ac'
 
 Please note that further parsing of the two latter modules is necessary - it is documented in the source-code. 
 
