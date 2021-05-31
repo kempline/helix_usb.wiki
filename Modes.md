@@ -1,4 +1,4 @@
-# The state pattern
+# The State Pattern
 
 Over the years, I worked on different projects where the software is typically in different states. I found the [State Pattern](https://en.wikipedia.org/wiki/State_pattern) to be very useful so it was obvious that I will use it in this project as well. Currently, the following states are implemented. 
 
