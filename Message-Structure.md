@@ -12,7 +12,7 @@ the first 9 bytes are not part of this number.
 # Channels (byte 5 or 7) #
 Don't know if channel is the correct wording for this, but I found that there are three different communication paths, namely 0x1, 0x2 and 0x80. In USB there is something similar called "endpoint" but here, all three channels use the same USB-endpoint. When messages are sent to the device (HX Stomp) the 5th byte defines the channel. A reply from the device defines the channel in byte no 7. 
 
-[![Screenshot 2021-05-26 at 16.07.24.png](https://bitbucket.org/repo/LXz7y4E/images/3184765860-Screenshot%202021-05-26%20at%2016.07.24.png)](https://docs.google.com/spreadsheets/d/16mkTzveSs2vw4sQkTSEvrrIRGAVwGPAvaq6VSLzRxxo/edit?usp=sharing)
+[![](images/message_structure/1.png)](https://docs.google.com/spreadsheets/d/16mkTzveSs2vw4sQkTSEvrrIRGAVwGPAvaq6VSLzRxxo/edit?usp=sharing)
 
 As you can imagine I spent quite some time looking on those numbers. Personally, I found it hard to see the different channels just by the channel number. Thus, I implemented a python script that makes the nice color background in the sheets:
 
@@ -48,4 +48,4 @@ Here, after handshaking is done, the first line starting with 0x19 asks for the 
 To let the Device (HX Stomp) know that we successfully received the last data packet we send a small message (line 3) as acknowledgment. This procedure repeats until the last data data packet (see 0xba, **0x0**, 0x0, 0x18, 0xed, ...) for the current preset arrives. Even if we also acknowledge the last data transfer we know that this was the last message for the request. Thus it is time to parse preset data.
 
 [CLICK TO SWITCH TO GOOGLE SHEET]
-[![Screenshot 2021-05-26 at 15.26.56.png](https://bitbucket.org/repo/LXz7y4E/images/3398745094-Screenshot%202021-05-26%20at%2015.26.56.png)](https://docs.google.com/spreadsheets/d/1-8zQO6Z6925EXRCRpxz9_Ookuod1-DbMflkNMt05cC0/edit?usp=sharing)
+[![](images/message_structure/2.png)](https://docs.google.com/spreadsheets/d/1-8zQO6Z6925EXRCRpxz9_Ookuod1-DbMflkNMt05cC0/edit?usp=sharing)
