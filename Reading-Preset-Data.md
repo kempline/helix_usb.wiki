@@ -10,7 +10,8 @@ Once we received all the data information the first 16 bytes (bold in the screen
 
 After concatenating all the data information we receive a data chunk like this:
 (Click to enlarge)
-[![1_preset_data.png](https://bitbucket.org/repo/LXz7y4E/images/2761511781-1_preset_data.png)](https://drive.google.com/file/d/1bkibbSmXwKqzJopFn3N9S6kwJfuvC5JE/view?usp=sharing)
+
+[![](images/reading_preset_data/1.png)](https://drive.google.com/file/d/1bkibbSmXwKqzJopFn3N9S6kwJfuvC5JE/view?usp=sharing)
 
 ## Converting the data representation for Hex editors
 
@@ -31,11 +32,11 @@ python formatter.py "0x0, 0x0, 0xf6, 0x0, 0x1, 0xd, 0x0, 0x0, 0x83"
 
 Running the script with the preset data printed above the output is (click to enlarge):
 
-[![2_preset_data_hex_fiend.png](https://bitbucket.org/repo/LXz7y4E/images/3789685234-2_preset_data_hex_fiend.png)](https://drive.google.com/file/d/15ujyVUdpG833NHxwy-OZQ9SEkAkHOBlk/view?usp=sharing)
+[![](images/reading_preset_data/2.png)](https://drive.google.com/file/d/15ujyVUdpG833NHxwy-OZQ9SEkAkHOBlk/view?usp=sharing)
 
 This can be pasted into Hex Fiend - here's how it looks like:
 
-![Screenshot 2021-05-27 at 09.25.43.png](https://bitbucket.org/repo/LXz7y4E/images/575122534-Screenshot%202021-05-27%20at%2009.25.43.png)
+![](images/reading_preset_data/3.png)
 
 ## On a first glance
 
@@ -70,7 +71,7 @@ Given that there is snapshot data, it can be assumed that the remaining data con
 
 It seems there is a separator "0x82, 0x13", but it occurs many more times than expected. Here's the debugger's output after splitting the preset data at "0x82, 0x13".
 
-![splittined_slots.png](https://bitbucket.org/repo/LXz7y4E/images/878394263-splittined_slots.png)
+![](images/reading_preset_data/4.png)
 
 After some comparison with the values shown on the HX Stomp, it became clear, that the slot number 3 is the input slot of the *upper* sound pipeline. The following 8 entries represent the slots that can be assigned on the HX Stomp or HX Edit. The next slot (number 10) is the Output of the *upper* sound pipeline, slot 11 the Input of the *lower* sound pipeline. Following, again 8 slots that can be assigned by the user before the 20th slot represents the Output section of the *lower* sound pipeline.
 
@@ -78,7 +79,7 @@ After some comparison with the values shown on the HX Stomp, it became clear, th
 
 After removing the "unused" slots the debugger shows:
 
-![slots0-19.png](https://bitbucket.org/repo/LXz7y4E/images/2321588569-slots0-19.png)
+![](images/reading_preset_data/5.png)
 
 ## Empty slots
 
@@ -108,8 +109,8 @@ Thus, the ID of the *Brit2204* Amp is '**0a**'
 
 For the remaining modules it is necessary to find the IDs as follows:
 
-* Amp+Cab: Bettwen index 16 and '09120ac3'
-* Dual-Cab:  Bettwen index 16 and '09100ac'
+* Amp+Cab: Between index 16 and '09120ac3'
+* Dual-Cab:  Between index 16 and '09100ac'
 
 Please note that further parsing of the two latter modules is necessary - it is documented in the source-code. 
 
