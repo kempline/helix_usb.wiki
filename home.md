@@ -11,7 +11,7 @@ Used HX Stomp firmware: 3.11
 As usual, we first need the existing source-code. Go and clone the git-repro:
 
 ```
-git clone https://heikozebresel@bitbucket.org/heikozebresel/helix_usb.git
+git clone https://github.com/kempline/helix_usb.git
 ```
 
 It is recommended to create a virtual python environment. At this point only one additional library ([pyusb](https://github.com/pyusb/pyusb)) needs to be added:
