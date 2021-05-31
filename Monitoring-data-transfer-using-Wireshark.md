@@ -13,11 +13,11 @@ To start capturing, click the shark fin symbol (most left in the toolbar). You s
 
 Now, do whatever you want to learn from the communication between HX Edit and HX Stomp, e.g. switch presets or change slot configurations. At the end, stop the capturing process using the Stop button in the toolbar.
 
-![0_2_start_capture.png](https://bitbucket.org/repo/LXz7y4E/images/2711735074-0_2_start_capture.png)
+![](images/monitoring_data_transfer_using_wireshark/1.png)
 
 Save the captured data as Wireshark's **.pcapng* file.
 
-![0_3_save_data.png](https://bitbucket.org/repo/LXz7y4E/images/1955055643-0_3_save_data.png)
+![](images/monitoring_data_transfer_using_wireshark/2.png)
 
 ## Export data to a simple text file ##
 
@@ -39,26 +39,26 @@ usb.dst=="1.3.1" || usb.src=="1.3.1"
 
 NOTE: The quotes are important!
 
-![5_optional_set_filter.png](https://bitbucket.org/repo/LXz7y4E/images/1816568214-5_optional_set_filter.png)
+![](images/monitoring_data_transfer_using_wireshark/3.png)
 
 Again, make sure to collapse the *USB URB* section before exporting to a text file. Otherwise the data shown in that section won't be exported and the information is important for the subsequent steps.
 
-![2_collapse_USB_URB.png](https://bitbucket.org/repo/LXz7y4E/images/1148343478-2_collapse_USB_URB.png)
+![](images/monitoring_data_transfer_using_wireshark/4.png)
 
 Go to File->Export Packet Dissections->As Plain Text...
 
-![3_start_export.png](https://bitbucket.org/repo/LXz7y4E/images/938587142-3_start_export.png)
+![](images/monitoring_data_transfer_using_wireshark/5.png)
 
 Tick the "Bytes" checkbox, provide a name and click "Save"
 
-![4_settings_in_export.png](https://bitbucket.org/repo/LXz7y4E/images/4116509954-4_settings_in_export.png)
+![](images/monitoring_data_transfer_using_wireshark/6.png)
 
 ## Converting Wireshark dump to Excel sheet ##
 
 The Wireshark dump can be opened in a text editor. 
 
 (Click to enlarge)
-[![Link Text](https://bitbucket.org/repo/LXz7y4E/images/1453375543-example_wireshark_dump.png)](https://drive.google.com/file/d/1kCMgOI-Sest4Lrbztd6vXElbFLu2lq0h/view?usp=sharing)
+[![](images/monitoring_data_transfer_using_wireshark/7.png)](https://drive.google.com/file/d/1kCMgOI-Sest4Lrbztd6vXElbFLu2lq0h/view?usp=sharing)
 
 Unfortunately, it is not useful in the form it is. Thus, there is another utility converting the text file to an Excel sheet. The script can be found at ./utils/packetdump_parser.py. It does a couple of different things that are documented in the source code. Most important features:
 
@@ -67,4 +67,4 @@ Unfortunately, it is not useful in the form it is. Thus, there is another utilit
 * Color highlighting for better readability of communication thru different *channels*.
 
 After applying the script the data looks like this:
-![Screenshot 2021-05-26 at 18.58.00.png](https://bitbucket.org/repo/LXz7y4E/images/2280681873-Screenshot%202021-05-26%20at%2018.58.00.png)
+![](images/monitoring_data_transfer_using_wireshark/8.png)
