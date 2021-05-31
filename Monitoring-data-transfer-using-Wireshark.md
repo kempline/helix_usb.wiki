@@ -7,8 +7,7 @@
 After installation, simply connect the HX Stomp to the computer, start HX Edit and Wireshark. 
 
 Wireshark shows a list with ports it can monitor. Select *USBPcap1* as shown below.
-
-![0_1_start_wireshark_and_hx_edit.png](https://bitbucket.org/repo/LXz7y4E/images/858665982-0_1_start_wireshark_and_hx_edit.png)
+![](images/monitoring_data_transfer_using_wireshark/0.png)
 
 To start capturing, click the shark fin symbol (most left in the toolbar). You should see many (many!) packages even if you don't do anything in HX Edit. This is because we already capture audio data which is constantly transferred via USB.
 
