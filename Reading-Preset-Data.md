@@ -2,7 +2,7 @@
 
 As explained [here](https://github.com/kempline/helix_usb/wiki/Modes#request_preset), it is possible to retrieve the current preset data from the Device. An example of a complete screenshot (without any acknowledgement replies from the Host) may look like this:
 
-![](https://drive.google.com/file/d/1je63qVr3dCeP914EZ6YJtOYQT7SmpjOz/view?usp=sharing)
+[[images/reading_preset_data/0.png]]
 
 ## Removing unnecessary communication information
 
