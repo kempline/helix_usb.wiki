@@ -27,13 +27,13 @@ After reconfiguration of channel 0x1, HX Edit requests the current preset's name
 Right after requesting the preset name HX Edit is going to request the current preset. This is how it looks like:
 
 (click to switch to Google sheet)
-[![Link Text](https://bitbucket.org/repo/LXz7y4E/images/2856111722-request_preset.png)](https://docs.google.com/spreadsheets/d/1-8zQO6Z6925EXRCRpxz9_Ookuod1-DbMflkNMt05cC0/edit?usp=sharing)
+[![](images/modes/3.png)](https://docs.google.com/spreadsheets/d/1-8zQO6Z6925EXRCRpxz9_Ookuod1-DbMflkNMt05cC0/edit?usp=sharing)
 
 ## request_preset_names ##
 
 As a last step if the initial initialisation process, HX Stomps requests all preset names in order to fill the list-view in the left user interface.
 
-[![request_presets.png](https://bitbucket.org/repo/LXz7y4E/images/4217747168-request_presets.png)](https://docs.google.com/spreadsheets/d/1czwkfeaRJrFy_BA2Rb2uY-jgaCK4UscHJ3oZ-OJUWQI/edit?usp=sharing)
+[![](images/modes/4.png)](https://docs.google.com/spreadsheets/d/1czwkfeaRJrFy_BA2Rb2uY-jgaCK4UscHJ3oZ-OJUWQI/edit?usp=sharing)
 
 ## standard ##
 
