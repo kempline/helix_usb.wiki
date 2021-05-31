@@ -69,15 +69,15 @@ Finally, an HX Edit for mobile devices could be developed on top of this project
 ## More documentation
 Rather than explaining many details here on the main page, several sub-pages describe different aspects of this project. 
 
-The [Message Structure](https://bitbucket.org/heikozebresel/helix_usb/wiki/Message%20Structure) is important for understanding the communication. My guess is, that I understand 30%-40% - most of it is explained here.
+The [Message Structure](https://github.com/kempline/helix_usb/wiki/Message-Structure) is important for understanding the communication. My guess is, that I understand 30%-40% - most of it is explained here.
 
-The project uses different [modes](https://bitbucket.org/heikozebresel/helix_usb/wiki/Modes), while communicating with the Stomp. Those modes are described here.
+The project uses different [modes](https://github.com/kempline/helix_usb/wiki/Modes), while communicating with the Stomp. Those modes are described here.
 
-Main useful feature of the project is to get the current preset from the Stomp. Thus, it is necessary to read the data (and to do something useful with it). [Here](https://bitbucket.org/heikozebresel/helix_usb/wiki/Reading%20Preset%20Data) is the documentation of what I understand from the data so far.
+Main useful feature of the project is to get the current preset from the Stomp. Thus, it is necessary to read the data (and to do something useful with it). [Here](https://github.com/kempline/helix_usb/wiki/Reading-Preset-Data) is the documentation of what I understand from the data so far.
 
-If you want to capture your own data being transferred between HX Stomp and HX Edit, you might be interested in the [workflow I set up](https://bitbucket.org/heikozebresel/helix_usb/wiki/Monitoring%20data%20transfer%20using%20Wireshark) for this project.
+If you want to capture your own data being transferred between HX Stomp and HX Edit, you might be interested in the [workflow I set up](https://github.com/kempline/helix_usb/wiki/Monitoring-data-transfer-using-Wireshark) for this project.
 
-[Here](https://bitbucket.org/heikozebresel/helix_usb/wiki/usb_monitor.py), a small tool called usb_monitor.py is explained.
+[Here](https://github.com/kempline/helix_usb/wiki/USB-Monitor), a small tool called usb_monitor.py is explained.
 
 ## License
 
