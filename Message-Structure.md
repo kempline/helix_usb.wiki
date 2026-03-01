@@ -49,3 +49,56 @@ To let the Device (HX Stomp) know that we successfully received the last data pa
 
 [CLICK TO SWITCH TO GOOGLE SHEET]
 [![](images/message_structure/2.png)](https://docs.google.com/spreadsheets/d/1-8zQO6Z6925EXRCRpxz9_Ookuod1-DbMflkNMt05cC0/edit?usp=sharing)
+
+# Understanding data containing Preset Information
+
+## Reading Slots and Slot-parameters
+
+## Reading Switches Labels, Custom-labels and LED-Colors
+
+## Reading Switches Control-functions
+
+The section begins with the predefined byte-sequence 0x02, 0x82
+
+0282 	(Section begin)
+
+009d 			<- the 'd' in 0x9d shows: 13 Values to come 
+	d1 00 12 	<- last parameter (0x012 here): Function of instant/switch/pedal (see table below)
+	d1 00 00
+	d1 00 00
+	d1 00 00
+	d1 00 00
+	d1 00 00
+	d1 00 02
+	d1 00 0e
+	d1 00 05
+	d1 00 0f
+	d1 00 05
+	d1 00 00
+	d1 00 00
+	
+019d
+  97cc12cc04cc45cc00cc00cc00cc00 Instant 1
+  97cc00cc00cc00cc00cc00cc00cc00 Instant 2
+  97cc00cc00cc00cc00cc00cc00cc00 Instant 3
+  97cc00cc00cc00cc00cc00cc00cc00 Instant 4
+  97cc00cc00cc00cc00cc00cc00cc00 Instant 5
+  97cc00cc00cc00cc00cc00cc00cc00 Instant 6
+  97cc02cc04cc1ccc7fcc00cc00cc7f FS 1
+  97cc0ecc03cc00cc00cc00cc00cc00 FS 2
+  97cc05cc04cc0bcc7fcc01cc00cc00 FS 3
+  97cc0fcc00cc01cc00cc00cc00cc00 FS 4
+  97cc05cc04cc09cc7fcc01cc00cc00 FS 5
+  97cc00cc00cc00cc00cc00cc00cc00 Pedal 1
+  97cc00cc00cc00cc00cc00cc00cc00 Pedal 2
+
+ 058f 	(Next section)
+
+0x12 = Midi CC
+0x13 = Bank PC
+0x14 = MMC
+0x0d = Hotkey
+0x02 = CC Toggle
+0x0e = Preset
+0x05 = Note On
+0x0f = Snapshot
