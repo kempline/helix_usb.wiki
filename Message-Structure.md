@@ -96,12 +96,13 @@ The section begins with the predefined byte-sequence 0x02, 0x82
  058f 	(Next section)
 </code>
 
-
-0x12 = Midi CC
-0x13 = Bank PC
-0x14 = MMC
-0x0d = Hotkey
-0x02 = CC Toggle
-0x0e = Preset
-0x05 = Note On
-0x0f = Snapshot
+| NO   | COMMAND   |
+|------|-----------|
+| 0x12 | Midi CC   |
+| 0x13 | Bank PC   |
+| 0x14 | MMC       |
+| 0x0d | Hotkey    |
+| 0x02 | CC Toggle |
+| 0x0e | Preset    |
+| 0x05 | Note On   |
+| 0x0f | Snapshot  |
