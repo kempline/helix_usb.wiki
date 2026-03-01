@@ -63,8 +63,8 @@ The section begins with the predefined byte-sequence 0x02, 0x82
 0282 	(Section begin)
 
 009d 			<- the 'd' in 0x9d shows: 13 Values to come 
-	d1 00 12 	<- last parameter (0x012 here): Function of instant/switch/pedal (see table below)
-	d1 00 00
+\td1 00 12 	<- last parameter (0x012 here): Function of instant/switch/pedal (see table below)
+\td1 00 00
 	d1 00 00
 	d1 00 00
 	d1 00 00
