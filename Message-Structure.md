@@ -60,7 +60,8 @@ To let the Device (HX Stomp) know that we successfully received the last data pa
 
 The section begins with the predefined byte-sequence 0x02, 0x82
 
-`0282 	(Section begin)
+<code>
+0282 	(Section begin)
 
 009d 			<- the 'd' in 0x9d shows: 13 Values to come 
 	d1 00 12 	<- last parameter (0x012 here): Function of instant/switch/pedal (see table below)
@@ -92,7 +93,8 @@ The section begins with the predefined byte-sequence 0x02, 0x82
    97cc00cc00cc00cc00cc00cc00cc00 Pedal 1
    97cc00cc00cc00cc00cc00cc00cc00 Pedal 2
 
- 058f 	(Next section)`
+ 058f 	(Next section)
+</code>
 
 
 0x12 = Midi CC
