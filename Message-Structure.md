@@ -54,6 +54,31 @@ To let the Device (HX Stomp) know that we successfully received the last data pa
 
 ## Reading Slots and Slot-parameters
 
+Example of preset with Impulse Response (IR) Slot:
+<code>
+8313 
+  06 1c02
+  14 85        <- Unknown raw Value
+  18 83
+  17 c2		<- Single Slot (c2), Dual Slot (c3)
+  19 cc96     <- Amp/Effect/Cab in Slot #1
+  1a ff       <- Amp/Effect/Cab in Slot #2 (0xff => nothing)
+  09 14       <- Unknown integer Value
+  0a c3       <- Slot bypass stage (0xc2 = OFF; 0xc3=On)
+  0b 83       <- Unknown integer Value
+    02 05
+    03 05
+    04 95           <- '5' in 0x95 gives number of parameters that follow 
+      01            <- Param1 - Integer value
+      ca419f3333	<- Param2 - float parameter IEEE754 encoded (19.9)
+      ca469d0800	<- Param3 - float parameter IEEE754 encoded (20100)
+      ca3f800000	<- Param4 - float parameter IEEE754 encoded (1)
+      cac1900000	<- Param5 - float parameter IEEE754 encoded (-18)
+  1b <- binary data of Impulse Response
+    da0021363366353935626236646663333736393732313432386536313463346135623700
+
+</code>
+
 ## Reading Switches Labels, Custom-labels and LED-Colors
 
 The section begins with the predefined byte-sequence 0x08, 0x95. Next, we get a value such as 91, 92, 93 and so on. The LSB (1, 2, 3 here) tells us, how many sub-items we can expect. Please note that a switch can be connected to more than one control. Thus, there can be more than one element for each switch. In case more than one sub-item is available, the first sub-item might hold information about the first connected function such as sending a Midi CC. The 2nd sub-item might hold information to switch a block on/off.
