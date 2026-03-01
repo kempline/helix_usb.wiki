@@ -56,6 +56,78 @@ To let the Device (HX Stomp) know that we successfully received the last data pa
 
 ## Reading Switches Labels, Custom-labels and LED-Colors
 
+The section begins with the predefined byte-sequence 0x08, 0x95. Next, we get a value such as 91, 92, 93 and so on. The LSB (1, 2, 3 here) tells us, how many sub-items we can expect. Please note that a switch can be connected to more than one control. Thus, there can be more than one element for each switch. In case more than one sub-item is available, the first sub-item might hold information about the first connected function such as sending a Midi CC. The 2nd sub-item might hold information to switch a block on/off.
+
+Here is a simple example of one Switch with only one function:
+<code>
+0895
+91                              <- Expect 1 (0x01) sub-element with identifier 0x87
+  87
+    0a 00                       <- unknown
+    0b 840003                   <- unknown 
+    05 aa 434320546f67676c6500  <- Label information: aa: length of the text. a0=0, a1=1 character, aa=10 chars, b0=16 chars and so on. Next, the ASCII-based characters follow according to the length. This value represents the string "CC Toggle"
+    06 ce0007100c               <- unknown
+    07 c2                       <- slot bypass stage: 0xc2 (off/bypassed) or 0xc3 (on)
+    0c c2                       <- unknown bool variable
+    0e a8 4372756e63683e00      <- Custom Label information: a8: length of the text. his value represents the string "Crunch>"
+    0d c3                       <- unknown bool variable
+    10 06                       <- LED Color index (see led color table below
+    0f c3                       <- unknown bool variable
+</code>
+
+A more complex switch with four connected functions:
+
+<code>
+94
+  87
+    0a 00
+    0b 840003
+    05 a5 4e6f746500
+    06 ce0007100c
+    07 c2
+    0c c3
+    0e a1 00
+    0d c2
+    10 04
+    0f c3
+  87
+    0a 01             <- this value increments for each subelement
+    0b 850001
+    05 a7 4368726f6d6500
+    06 ce0003000b
+    07 c2
+    08 01
+    0c c3
+    0e a1 00
+    0d c2
+    10 04
+    0f c3
+  87
+    0a 02
+    0b850001
+    05 ac 446f75626c652054616e6b00
+    06 ce00ff2d00
+    07 c3
+    08 06
+    0c c3
+    0e a1 00
+    0d c2
+    10 04
+    0f c3
+  87
+    0a 03
+    0b850001
+    05 ad 566f6c756d6520506564616c00
+    06 cdff80
+    07 c3
+    08 07
+    0c c3
+    0e a1 00
+    0d c2
+    10 04
+    0f c3
+</code>
+
 ## Reading Switches Control-functions
 
 The section begins with the predefined byte-sequence 0x02, 0x82. Next, there are two sub-sections `009d` and `019d`. The idea is similar to other parts of preset data. The 'd' tells us, that there are `0x0d` (=13) subelements to expect. These subs belong to Switch 1-5, Instant 1-6, Pedal 1 and Pedal 2.
