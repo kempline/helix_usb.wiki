@@ -94,6 +94,7 @@ The section begins with the predefined byte-sequence 0x02, 0x82
 
  058f 	(Next section)`
 
+
 0x12 = Midi CC
 0x13 = Bank PC
 0x14 = MMC
