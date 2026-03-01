@@ -65,15 +65,19 @@ Here is a simple example of one Switch with only one function:
   87
     0a 00                       <- unknown
     0b 840003                   <- unknown 
-    05 aa 434320546f67676c6500  <- Label information: aa: length of the text. a0=0, a1=1 character, aa=10 chars, b0=16 chars and so on. Next, the ASCII-based characters follow according to the length. This value represents the string "CC Toggle"
+    05 aa 434320546f67676c6500  <- *1
     06 ce0007100c               <- unknown
     07 c2                       <- slot bypass stage: 0xc2 (off/bypassed) or 0xc3 (on)
     0c c2                       <- unknown bool variable
-    0e a8 4372756e63683e00      <- Custom Label information: a8: length of the text. his value represents the string "Crunch>"
+    0e a8 4372756e63683e00      <- *2
     0d c3                       <- unknown bool variable
     10 06                       <- LED Color index (see led color table below
     0f c3                       <- unknown bool variable
 </code>
+
+*1: Label information: aa: length of the text. a0=0, a1=1 character, aa=10 chars, b0=16 chars and so on. Next, the ASCII-based characters follow according to the length. This value represents the string "CC Toggle"
+
+*2 Custom Label information: a8: length of the text. his value represents the string "Crunch>"
 
 A more complex switch with four connected functions:
 
