@@ -54,7 +54,7 @@ To let the Device (HX Stomp) know that we successfully received the last data pa
 
 ## Reading Slots and Slot-parameters
 
-Example of preset with Impulse Response (IR) Slot:
+Example of slot holding an Impulse Response (IR):
 <code>
 8313 
   06 1c02
@@ -66,9 +66,9 @@ Example of preset with Impulse Response (IR) Slot:
   09 14       <- Unknown integer Value
   0a c3       <- Slot bypass stage (0xc2 = OFF; 0xc3=On)
   0b 83       <- Unknown integer Value
-    02 05
+    02 05     <- Number of parameters that follow 
     03 05
-    04 95           <- '5' in 0x95 gives number of parameters that follow 
+    04 95           
       01            <- Param1 - Integer value
       ca419f3333	<- Param2 - float parameter IEEE754 encoded (19.9)
       ca469d0800	<- Param3 - float parameter IEEE754 encoded (20100)
