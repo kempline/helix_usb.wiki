@@ -58,7 +58,9 @@ To let the Device (HX Stomp) know that we successfully received the last data pa
 
 ## Reading Switches Control-functions
 
-The section begins with the predefined byte-sequence 0x02, 0x82
+The section begins with the predefined byte-sequence 0x02, 0x82. Next, there are two sub-sections `009d` and `019d`. The idea is similar to other parts of preset data. The 'd' tells us, that there are `0x0d` (=13) subelements to expect. These subs belong to Switch 1-5, Instant 1-6, Pedal 1 and Pedal 2.
+
+It seems that section `009d` only holds information about the function itself. Somehow redundant, section `019d` uses its first parameter to store this information again. The table at the end of this sub-chapter shows all functions available in my personal presets. There might be more features such as Looper and so on. All other parameters in section `019d` simply hold the parameters also shown in the UI such as Midi-Channel, CC-Value, Dim-Value, Lit-Value, Latching Type (in case of Midi CC command).
 
 <code>
 0282 	(Section begin)
